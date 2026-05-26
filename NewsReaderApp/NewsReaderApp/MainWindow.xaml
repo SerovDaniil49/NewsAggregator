@@ -1,0 +1,22 @@
+﻿<Window x:Class="NewsReaderApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Новостной агрегатор" Height="650" Width="1000">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Border Grid.Column="0" Background="#2C3E50">
+            <StackPanel Margin="10">
+                <TextBlock Text="НОВОСТНОЙ АГРЕГАТОР" FontSize="14" FontWeight="Bold" Foreground="White" TextWrapping="Wrap" Margin="0,10"/>
+                <Button x:Name="btnFeed" Content="📰 Моя лента" Height="40" Margin="0,10" Background="#3498DB" Foreground="White"/>
+                <Button x:Name="btnSubscriptions" Content="📌 Мои подписки" Height="40" Margin="0,5" Background="#34495E" Foreground="White"/>
+                <Button x:Name="btnSearch" Content="🔍 Поиск новостей" Height="40" Margin="0,5" Background="#34495E" Foreground="White"/>
+                <Button x:Name="btnProfile" Content="👤 Мой профиль" Height="40" Margin="0,5" Background="#34495E" Foreground="White"/>
+                <Button x:Name="btnLogout" Content="🚪 Выход" Height="40" Margin="0,20,0,0" Background="#E74C3C" Foreground="White"/>
+            </StackPanel>
+        </Border>
+        <Frame x:Name="MainFrame" Grid.Column="1" NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>

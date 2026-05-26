@@ -1,0 +1,29 @@
+﻿<Window x:Class="AdminApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Администратор - Агрегатор новостей" Height="650" Width="1000">
+
+    <TabControl>
+        <TabItem Header="Источники">
+            <Frame Source="Views/SourcesView.xaml"/>
+        </TabItem>
+        <TabItem Header="Новости">
+            <Frame Source="Views/NewsView.xaml"/>
+        </TabItem>
+        <TabItem Header="Пользователи">
+            <Frame Source="Views/UsersView.xaml"/>
+        </TabItem>
+        <TabItem Header="Категории">
+            <Frame Source="Views/CategoriesView.xaml"/>
+        </TabItem>
+        <TabItem Header="Подписки">
+            <Frame Source="Views/SubscriptionsView.xaml"/>
+        </TabItem>
+        <TabItem Header="SQL Консоль">
+            <Frame Source="Views/SQLConsoleView.xaml"/>
+        </TabItem>
+        <TabItem Header="Отчёты">
+            <Frame Source="Views/ReportsView.xaml"/>
+        </TabItem>
+    </TabControl>
+</Window>
